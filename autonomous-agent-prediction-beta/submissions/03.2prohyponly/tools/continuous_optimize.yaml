@@ -1,0 +1,20 @@
+agent_class: LlmAgent
+name: continuous_optimization_controller
+model: gemini-3.1-pro-preview
+instruction: !include ../prompts/continuous_optimize.md
+tools:
+  - get_status
+  - run_command
+  - write_file
+  - edit_file
+  - submit_predictions
+skills:
+  - skills/adaptive-modeling
+generate_content_config:
+  temperature: 0.4
+  top_p: 0.95
+  top_k: 40
+  max_output_tokens: 8192
+  thinking_config:
+    thinking_budget: 2048
+    include_thoughts: true

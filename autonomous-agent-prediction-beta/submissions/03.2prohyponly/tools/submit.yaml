@@ -1,0 +1,14 @@
+agent_class: LlmAgent
+name: candidate_submission_controller
+model: gemini-3.5-flash
+instruction: !include ../prompts/submit.md
+tools:
+  - submit_predictions
+  - get_status
+  - run_command
+skills:
+  - skills/adaptive-modeling
+generate_content_config:
+  temperature: 0.0
+  top_p: 0.9
+  max_output_tokens: 2048

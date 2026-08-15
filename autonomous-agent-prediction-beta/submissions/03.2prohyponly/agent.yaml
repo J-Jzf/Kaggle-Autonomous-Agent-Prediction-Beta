@@ -1,0 +1,13 @@
+agent_class: SequentialAgent
+name: adaptive_roc_auc_pipeline
+description: Profile-first adaptive tabular binary-classification pipeline.
+sub_agents:
+  - config_path: quick.yaml
+  - config_path: tools/eda.yaml
+  - config_path: tools/route.yaml
+  - config_path: tools/preprocess.yaml
+  - config_path: tools/probe.yaml
+  - config_path: tools/finalist.yaml
+  - config_path: tools/submit.yaml
+  - config_path: tools/continuous_optimize.yaml
+  - config_path: tools/select.yaml

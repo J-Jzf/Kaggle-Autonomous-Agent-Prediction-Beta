@@ -8,3 +8,6 @@ output/
 autonomous-agent-prediction-beta/submissions/*
 !autonomous-agent-prediction-beta/submissions/03.2prohyponly/
 !autonomous-agent-prediction-beta/submissions/03.2prohyponly/**
+submissions/*
+!submissions/03.2prohyponly/
+!submissions/03.2prohyponly/**
